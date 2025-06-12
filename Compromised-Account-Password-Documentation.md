@@ -13,3 +13,5 @@ Error Codes Explained:
 50158 (Session expired or invalid)- Often occurs after successful primary auth when the session token is invalid or expired.
 
 53004 (AcceptCompliantDevice not configured)- User passed password auth, but Conditional Access required a compliant device and the org hasn’t configured the setting (common with guest users).
+
+50074 (User needs to perform multi-factor authentication (MFA))- The user entered the correct password, but failed or skipped MFA. Indicates the actor likely has the password.
